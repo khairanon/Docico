@@ -1,0 +1,23 @@
+Docico Financeiro, versão para GitHub Pages
+
+COMO PUBLICAR (uma vez só)
+1. Entre em github.com e crie um repositório novo, público, chamado docico-financeiro.
+2. Clique em "uploading an existing file" e arraste TODOS os arquivos desta pasta
+   (index.html, sw.js, manifest.webmanifest e os 3 ícones). Clique em Commit changes.
+3. Vá em Settings > Pages. Em "Branch", escolha main e a pasta / (root). Clique em Save.
+4. Espere 1 ou 2 minutos. O endereço do app será:
+   https://SEU-USUARIO.github.io/docico-financeiro/
+
+COMO INSTALAR NO CELULAR
+iPhone: abra o endereço no Safari > Compartilhar > Adicionar à Tela de Início.
+Android: abra no Chrome > três pontinhos > Instalar app.
+
+IMPORTANTE SOBRE OS DADOS
+Os pedidos ficam salvos só no celular onde o app está instalado.
+Faça um backup toda semana em Ajustes > Fazer backup e guarde o arquivo
+(no WhatsApp, e-mail ou Drive). Para trocar de celular, instale o app no novo
+e use Ajustes > Restaurar backup.
+
+PARA ATUALIZAR O APP
+Envie o novo index.html para o mesmo repositório (substituindo o antigo).
+Os dados salvos no celular não são apagados.
